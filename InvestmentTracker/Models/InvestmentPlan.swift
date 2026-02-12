@@ -15,16 +15,19 @@ struct InvestmentPlan: Codable {
     )
 }
 
-enum InvestDay: String, Codable, CaseIterable {
+enum InvestDay: String, Codable, CaseIterable, Identifiable {
     case monday, tuesday, wednesday, thursday, friday
 
+    var id: String { rawValue }
     var displayName: String { rawValue.capitalized }
 }
 
-enum DCAFrequency: String, Codable, CaseIterable {
+enum DCAFrequency: String, Codable, CaseIterable, Identifiable {
     case weekly
     case biweekly
     case monthly
+
+    var id: String { rawValue }
 
     var displayName: String {
         switch self {
@@ -43,11 +46,12 @@ enum DCAFrequency: String, Codable, CaseIterable {
     }
 }
 
-enum RiskTolerance: String, Codable, CaseIterable {
+enum RiskTolerance: String, Codable, CaseIterable, Identifiable {
     case conservative
     case moderate
     case aggressive
 
+    var id: String { rawValue }
     var displayName: String { rawValue.capitalized }
 
     var maxCryptoAllocation: Double {

@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 import SwiftData
 
 /// Manages SwiftData persistence for portfolio items and user settings.

@@ -2,7 +2,7 @@ import Foundation
 import SwiftData
 
 @Model
-final class PortfolioItem {
+final class PortfolioItem: Identifiable {
     @Attribute(.unique) var ticker: String
     var displayName: String
     var assetTypeRaw: String

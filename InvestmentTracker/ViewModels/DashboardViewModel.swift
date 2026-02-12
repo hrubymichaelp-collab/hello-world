@@ -1,5 +1,4 @@
 import Foundation
-import SwiftData
 import Combine
 
 /// ViewModel for the main dashboard view.

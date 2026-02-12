@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 
 /// Market analysis engine that generates investment recommendations
 /// based on technical indicators, sentiment, and portfolio allocation.

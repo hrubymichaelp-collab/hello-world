@@ -68,7 +68,7 @@ final class InvestmentPlanViewModel: ObservableObject {
 
         // Sort by opportunity score and mark top pick
         recs.sort { $0.confidenceScore > $1.confidenceScore }
-        if var topRec = recs.first {
+        if let topRec = recs.first {
             recs[0] = InvestmentRecommendation(
                 ticker: topRec.ticker,
                 displayName: topRec.displayName,
